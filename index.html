@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para la niña más linda ❤️</title>
+
+<style>
+
+body{
+background:#f8c8dc;
+font-family: Georgia, serif;
+margin:0;
+text-align:center;
+overflow:hidden;
+}
+
+h1{
+color:#8b004f;
+margin-top:80px;
+font-size:36px;
+}
+
+button{
+background:#ff4f87;
+color:white;
+border:none;
+padding:15px 25px;
+font-size:18px;
+border-radius:10px;
+cursor:pointer;
+}
+
+#carta{
+display:none;
+background:white;
+width:450px;
+margin:auto;
+margin-top:40px;
+padding:30px;
+border-radius:15px;
+color:#4a0030;
+line-height:1.7;
+}
+
+#foto{
+display:none;
+position:absolute;
+right:120px;
+bottom:120px;
+width:120px;
+border-radius:10px;
+}
+
+.corazon{
+position:fixed;
+font-size:18px;
+animation:subir 6s linear linear;
+}
+
+@keyframes subir{
+0%{transform:translateY(100vh);}
+100%{transform:translateY(-10vh);}
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Para mi niña linda ❤️</h1>
+
+<br>
+
+<button onclick="abrirCarta()">💌 Abrir carta</button>
+
+<div id="carta">
+
+<p>
+
+¿Como sé que te amo?<br><br>
+
+Porque siento un impulso de hacerte feliz,<br>
+por verte bien y por entregarme tu corazón<br>
+cuando más lo necesite porque todos los dias deseo verte<br>
+para darte un beso y vernos a los ojitos mientras jugamos con<br>
+la nariz.<br><br>
+
+Sé que he sido atrevido con todo lo que he dicho<br>
+y con las promesas que te he hecho,<br>
+pero no pienso dejarte nunca.<br><br>
+
+Quiero hacer todo lo posible por cumplirlo,<br>
+no tengas miedo.<br><br>
+
+Cuando miro a mi alrededor<br>
+nadie tiene lo que tú tienes eres especial mi niña<br>
+solo dejame seguir en tu corazoncito.<br><br>
+
+<b>TE AMO</b><br>
+Mi lobita ❤️
+
+</p>
+
+</div>
+
+<img id="foto" src="Amor_mio.png">
+
+<script>
+
+function abrirCarta(){
+
+document.getElementById("carta").style.display="block"
+document.getElementById("foto").style.display="block"
+
+}
+
+function crearCorazon(){
+
+let corazon=document.createElement("div")
+
+corazon.className="corazon"
+corazon.innerHTML="❤️"
+
+corazon.style.left=Math.random()*100+"vw"
+
+document.body.appendChild(corazon)
+
+setTimeout(()=>{
+corazon.remove()
+},6000)
+
+}
+
+setInterval(()=>{
+
+if(Math.random()<0.25){
+crearCorazon()
+}
+
+},200)
+
+</script>
+
+</body>
+</html>
